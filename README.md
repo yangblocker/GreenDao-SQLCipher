@@ -1,3 +1,5 @@
+
+
 GreenDao-SQLCipher
 ==================
 
@@ -12,4 +14,4 @@ was born.
 Project description
 ------------------------
 
-This project is based on the greenDao code on github and rewrite, maybe is not the latest code. I have rewrite DaoCore and DaoGenerator code,Let it support SQLCipher. You can learn it from DaoExample, good luck to you.
+This project is based on the greenDao code on github and rewrite, maybe is not the latest code. I have rewrite DaoCore and DaoGenerator code,Let it support SQLCipher. You can learn it from DaoExample (see DBManager for initialization), good luck to you.
